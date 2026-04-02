@@ -1,0 +1,25 @@
+{
+  "company": {
+    "name": "SergiuBrew Coffee",
+    "address": "123 Coffee Street, Bucharest, Romania",
+    "phone": "+40 123 456 789",
+    "email": "contact@sergiubrew.com",
+    "website": "www.sergiubrew.com",
+    "logo": ""
+  },
+  "email": {
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender_email": "your-email@gmail.com",
+    "sender_password": "your-app-password",
+    "use_tls": true
+  },
+  "invoice": {
+    "currency": "EUR",
+    "tax_rate": 19.0,
+    "payment_terms": "Net 30",
+    "bank_name": "Example Bank",
+    "bank_iban": "RO00EXMP0000000000000000"
+  },
+  "output_dir": "output"
+}
